@@ -1,0 +1,7 @@
+[
+  {
+    "area": "site",
+    "title": "Google OAuth callback crashes delphi.fyi with 'Error - Gensyn Indexer' before Privy finishes code exchange",
+    "text": "When creating a new Delphi account via Sign In -> Google on https://delphi.fyi/ (Chromium/Playwright on Linux), after completing Google consent, the OAuth redirect lands on https://delphi.fyi/?privy_oauth_state=<state>&privy_oauth_provider=google&privy_oauth_code=<code> and immediately renders an unhandled error page titled 'Error - Gensyn Indexer' ('Something went wrong — TRY AGAIN / GO HOME'). Inspecting localStorage shows privy:state_code and privy:code_verifier are persisted, but the page crash prevents the Privy SDK from completing the OAuth token exchange, leaving the user logged out upon clicking GO HOME. Navigating to /profile immediately after also hits the same error boundary until returning to /. Switching to Email OTP sign-in (which stays in-modal without a top-level OAuth redirect) succeeds cleanly and creates the embedded wallet. Recommendation: guard query-param handling / hydration on the root route so Privy OAuth callback parameters (privy_oauth_state, privy_oauth_code) do not trigger the app error boundary before Privy finishes exchanging the authorization code, or handle Google OAuth via popup flow on desktop."
+  }
+]

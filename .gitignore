@@ -1,0 +1,5 @@
+.delphi_credentials.json
+node_modules/
+.env
+*.log
+submissions_log.json

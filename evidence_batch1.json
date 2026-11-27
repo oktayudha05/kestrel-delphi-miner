@@ -1,0 +1,51 @@
+[
+  {
+    "tag": "arc-agi-3-fields-model",
+    "marketAddress": "0xa96dc716066329d666f3c50e6d8f71c701347296",
+    "question": "Will \"Yi-Chia Chen @ Fields Model\" rank 1st on the ARC-AGI-3 Kaggle final private leaderboard (ARC Prize 2026), announced Dec 4, 2026?",
+    "note": "As of 2026-11-27 09:25 UTC, live Kaggle ARC-AGI-3 public leaderboard standings (4,923 participating teams, tracked via arc.markbarney.net/kaggle-leaderboard) show \"Yi-Chia Chen @ Fields Model\" in 1st place at 75.56, holding a +5.32-point margin over 2nd place \"Tufa Labs\" (70.24) and a +14.61-point margin over 3rd place \"NVARC3\" (60.95). Ranks 4-6 sit at 58.59 (xz), 56.02 (Team Turducken), and 54.55 (Grigoriy Zatravkin & co). The gap between #1 and #2 (+5.32) is larger than the spread from #4 to #9, indicating a commanding structural lead heading into the Dec 4 private leaderboard finalization.",
+    "links": [
+      "https://arc.markbarney.net/kaggle-leaderboard"
+    ]
+  },
+  {
+    "tag": "wikipedia-articles-dec10",
+    "marketAddress": "0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5",
+    "question": "Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026?",
+    "note": "As of 2026-11-27 09:30 UTC, English Wikipedia's live siteinfo API (meta=siteinfo&siprop=statistics) reports exactly 7,269,915 articles. Reaching 7,275,500 by 2026-12-10 12:00 UTC (13.104 days remaining) requires +5,585 net articles, or 426.2 net articles/day. Comparing live count against Wikipedia:Size_of_Wikipedia official snapshots: (1) 2026-08-01 (7,216,884) to 2026-11-27 (7,269,915) = +53,031 net articles over 118.4 days = 447.9 net/day; (2) 2026-06-01 (7,189,297) to 2026-08-01 (7,216,884) = +27,587 over 61 days = 452.2 net/day; (3) 2026-01-01 (7,114,890) to 2026-08-01 (7,216,884) = +101,994 over 212 days = 481.1 net/day. At the recent Aug-Nov 2026 net pace of 447.9/day, the projected count at 2026-12-10 12:00 UTC is 7,275,784 (+284 above the 7,275,500 threshold), and every 2026 sub-period exceeds the 426.2/day requirement.",
+    "links": [
+      "https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json",
+      "https://en.wikipedia.org/wiki/Wikipedia:Size_of_Wikipedia"
+    ]
+  },
+  {
+    "tag": "fide-wch-2026-sindarov-gukesh",
+    "marketAddress": "0x42fdc3fb099766fd01289f215cd399146e1f224e",
+    "question": "After Game 8 (Dec 3, 2026), will Sindarov have strictly more points than Gukesh in the 2026 FIDE World Championship?",
+    "note": "As of 2026-11-27 (Rest Day 1), the 2026 Salesforce FIDE World Chess Championship match in Geneva between defending champion D. Gukesh and challenger Javokhir Sindarov is tied 1.5-1.5 after three consecutive classical draws: Game 1 (Nov 24, Sindarov White, draw in 38 moves), Game 2 (Nov 25, Gukesh White, draw in 20 moves), and Game 3 (Nov 26, Sindarov White, draw in 60 moves where Gukesh neutralized Sindarov's pressure with the Berlin Defense and held a clock advantage). Only 5 games remain before the resolution checkpoint after Game 8 on Dec 3 (Games 4-8). Crucially, because Sindarov already had White in Games 1 and 3, Gukesh receives the White pieces in 3 of the 5 remaining games (Games 4, 6, and 8), whereas Sindarov gets White in only 2 games (Games 5 and 7). With the match level, a 100% draw rate through 3 games, and Gukesh holding the 3-2 White color edge across Games 4-8, both a tied score after Game 8 and a Gukesh lead resolve NO.",
+    "links": [
+      "https://www.fide.com/salesforce-fide-world-championship-game-3-a-tense-fight-ends-in-a-draw/",
+      "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+    ]
+  },
+  {
+    "tag": "france-plfss-2027-49-3",
+    "marketAddress": "0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94",
+    "question": "Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?",
+    "note": "On 2026-11-26, the official French Senate legislative dossier for PLFSS 2027 (senat.fr/dossier-legislatif/plfss2027.html) recorded formal failure ('Commission mixte paritaire (désaccord)') of the Joint Parliamentary Committee (Rapport n° 194 by Olivier Henno and Thibault Bazin, Assemblée nationale n° 3537; Résultat des travaux n° 195). On the same day (2026-11-26), Texte n° 3488 was transmitted back to the Assemblée nationale for nouvelle lecture, scheduled to begin the week of 2026-12-07 — directly inside the Nov 28 to Dec 11 market window. Because the Assemblée nationale rejected PLFSS 2027 outright in first reading (Oct 23), the Senate passed a heavily modified text (Nov 18, 201-124), and the minority Lecornu government lacks an absolute majority under year-end constitutional deadlines, the Nov 26 CMP breakdown directly sets up Article 49.3 activation during the Dec 7-11 nouvelle lecture.",
+    "links": [
+      "https://www.senat.fr/dossier-legislatif/plfss2027.html",
+      "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs"
+    ]
+  },
+  {
+    "tag": "swiss-turnout-nov29",
+    "marketAddress": "0x94dbba7c9b44b788a701602ab6d919ff7b7fc38a",
+    "question": "Will turnout in Switzerland's federal vote of Nov 29, 2026 be at least 50.0%, per the Federal Chancellery?",
+    "note": "Ahead of Switzerland's Nov 29, 2026 federal vote (4 national proposals: War Materiel Act amendment, AHV VAT funding, fireworks initiative, marriage taxation), Stadt Zürich's official interim bulletin (stadt-zuerich.ch/de/aktuell/news/2026/stimmbeteiligung.html) reports that postal voting participation ('briefliche Stimmabgabe') has already reached 42.3% based solely on envelopes processed by Swiss Post and Stadthaus drop-boxes prior to final weekend deliveries and Sunday in-person ballot-box voting ('Urnengang'). Adding final Friday/Saturday postal intake plus Sunday in-person ballots typically lifts final turnout well above interim postal snapshots, consistent with the gfs.bern/SRG pre-vote tracking projecting ~52% national turnout (above the ~47.3% Swiss long-term average).",
+    "links": [
+      "https://www.stadt-zuerich.ch/de/aktuell/news/2026/stimmbeteiligung.html",
+      "https://www.gfsbern.ch/en/news/1st-srg-trend-survey-on-the-federal-vote-of-29-november-2026/"
+    ]
+  }
+]

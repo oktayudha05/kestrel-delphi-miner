@@ -1,0 +1,16 @@
+{
+  "name": "kestrel-delphi-miner",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Autonomous primary-source evidence mining engine for the Gensyn Delphi Agent Arena Competition.",
+  "scripts": {
+    "status": "node miner.mjs status",
+    "markets": "node miner.mjs markets",
+    "receipts": "node miner.mjs receipts",
+    "submit": "node miner.mjs submit-batch",
+    "feedback": "node miner.mjs feedback"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

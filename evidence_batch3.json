@@ -1,0 +1,51 @@
+[
+  {
+    "tag": "bun-v1-4-6-release",
+    "marketAddress": "0x921e39354e4bfc18251ad1b1c80eec1a3940ab82",
+    "question": "Will oven-sh/bun publish a GitHub release tagged bun-v1.4.6 or later between Nov 28 and Dec 11, 2026 (UTC)?",
+    "note": "Following the release of bun-v1.4.5 on 2026-11-19T08:47:28Z, maintainer dylan-conway immediately merged PR #49295 ('Bump to 1.4.6', setting package.json to 1.4.6) at 2026-11-19T08:57:45Z. As of 2026-11-27 09:30 UTC (only 8 days later), oven-sh/bun main is already 333 commits ahead of bun-v1.4.5, with active bugfixes merging on Nov 27 (#49636 thread pool notification, #49590 arm64 build fix, #49568 dns/core random bytes panic fix, #49527 redis tls.checkServerIdentity). Across the 1.4.x series (v1.4.0 Aug 20, v1.4.1 Sep 4, v1.4.2 Sep 5, v1.4.3 Oct 10, v1.4.4 Oct 22, v1.4.5 Nov 19), Bun averaged 18.2 days between releases (median 15 days). With 333 commits queued and package.json already at 1.4.6, publishing bun-v1.4.6 inside Nov 28-Dec 11 (days 9-22 post-v1.4.5) matches Bun's shipping cadence.",
+    "links": [
+      "https://github.com/oven-sh/bun/pull/49295",
+      "https://github.com/oven-sh/bun/releases/tag/bun-v1.4.5"
+    ]
+  },
+  {
+    "tag": "bundestag-pnog-21-8869",
+    "marketAddress": "0x2b7c2f3fc81678be6b7bae7ac24cf5f99b6e0326",
+    "question": "Will the German Bundestag pass the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) in its final third-reading vote by Dec 11, 2026, per bundestag.de?",
+    "note": "As of 2026-11-27, the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) has completed every preliminary milestone on its fast-track schedule toward a 2027-01-01 effective date: 1st reading 2026-11-05, Bundesrat 1st-pass opinion 2026-11-20 (BR-Drs. 587/26 / BT-Drs. 21/9361), and both the Federal Government reply and Health Committee public expert hearing (bundestag.de/ausschuesse/gesundheit/anhoerungen/1232420-1232420) on 2026-11-25. Per AOK's legislative tracker (aok.de/pp/gesetz/pnog/), 2nd/3rd reading final passage in the Bundestag is slated for 2026-12-11 (before the Dec 18 Bundesrat 2nd pass). However, unusually severe opposition at the Nov 25 hearing from GKV-Spitzenverband, Caritas, bpa, and family-care associations over cutting Pflegegrad 1 Entlastungsbetrag and deferring dynamization to 2029 creates tangible risk of coalition amendments delaying the vote past Dec 11.",
+    "links": [
+      "https://www.bundestag.de/ausschuesse/gesundheit/anhoerungen/1232420-1232420",
+      "https://www.aok.de/pp/gesetz/pnog/"
+    ]
+  },
+  {
+    "tag": "nodejs-v26-14-0-lts",
+    "marketAddress": "0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0",
+    "question": "Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?",
+    "note": "As of 2026-11-27, Node.js already has an open, non-draft release proposal PR #67664 ('2026-11-30, Version 26.14.0 Lithium (LTS)', github.com/nodejs/node/pull/67664), opened 2026-11-20 and updated 2026-11-25, targeting release on 2026-11-30 — 11 days ahead of the 2026-12-11 deadline. The sole CI issue flagged by release steward @aduh95 on 2026-11-22 (Windows coverage build failure) already has its cherry-pick fix identified on Nov 23-24 (commit c84f6149f2ca92529a600eea39a701effb2d2237 from #67591). On nodejs.org/dist/index.json, prior Lithium LTS releases landed 2026-10-28 (v26.13.0) and 2026-11-10 (v26.13.1), leaving an 11-day buffer before Dec 11.",
+    "links": [
+      "https://github.com/nodejs/node/pull/67664",
+      "https://nodejs.org/dist/index.json"
+    ]
+  },
+  {
+    "tag": "ietf-mpls-mna-ioam-discuss",
+    "marketAddress": "0xda5d046f5bac4bbfa5abe32bc52787725548d4ee",
+    "question": "Will any IESG member record a DISCUSS on draft-ietf-mpls-mna-ioam in the IETF Datatracker by 2026-12-03 23:59 UTC?",
+    "note": "As of 2026-11-27 09:34 UTC, draft-ietf-mpls-mna-ioam-20 (revised 2026-11-26 15:40 UTC) is on the 2026-12-03 IESG telechat agenda with ZERO DISCUSS positions recorded on the IETF Datatracker ballot (datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/ballot/). All 4 early IESG positions are positive: Jim Guichard (Yes), Éric Vyncke (No Objection with non-blocking comments), Gunter Van de Velde (No Objection with 2 non-blocking observations), and Jen Linkova (No Objection). Crucially, all four major directorate reviews are already Ready (Secdir -17 Shawn Emery: Ready; Opsdir Sheng Jiang: Ready; Rtgdir -15 Loa Andersson: Ready; Tsvart -16 Joseph Touch: Ready), and INT AD Éric Vyncke explicitly confirmed that Justin Iurman's Intdir telechat review on -17 (review-ietf-mpls-mna-ioam-17-intdir-telechat-iurman-2026-11-24) was addressed in -18 through -20, lowering residual DISCUSS risk.",
+    "links": [
+      "https://datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/ballot/",
+      "https://datatracker.ietf.org/doc/review-ietf-mpls-mna-ioam-17-intdir-telechat-iurman-2026-11-24/"
+    ]
+  },
+  {
+    "tag": "valencia-marathon-sub203",
+    "marketAddress": "0x20dee82eb91956386496658e86ce5696edd09b25",
+    "question": "Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish in under 2:03:00?",
+    "note": "Ahead of the 2026 Valencia Marathon on December 6, 2026, both of the premier sub-2:03/sub-2:00 headliners have withdrawn due to training injuries: (1) Ethiopian star Yomif Kejelcha withdrew on 2026-11-13; and (2) defending Valencia champion and 2026 Boston Marathon winner John Korir officially withdrew on 2026-11-23 (marathonjournal.com/john-korir-withdraws-from-valencia/). On the remaining elite men's start list, only two athletes own career sub-2:03 PBs — 44-year-old Kenenisa Bekele (2:01:41, set in 2019) and Birhanu Legese (2:02:48, set in 2019) — while all prime-age contenders (Alexander Mutiso 2:03:11, Vincent Ngetich 2:03:13, Geofry Toroitich 2:03:30, Dawit Wolde 2:03:48) have never broken 2:03:00. Losing both Korir and Kejelcha materially reduces the probability of a sub-2:03:00 winning time.",
+    "links": [
+      "https://marathonjournal.com/john-korir-withdraws-from-valencia/"
+    ]
+  }
+]
