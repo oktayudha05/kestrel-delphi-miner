@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "mexico-inegi-nov-cpi",
+    "marketAddress": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
+    "question": "Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026?",
+    "note": "On 2026-11-24, INEGI published its official first-half November 2026 CPI press release (Boletín de Indicador INPC, primera quincena de noviembre de 2026, inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_1q2026_11.pdf), covering half of the full November 2026 reference period. Annual headline INPC inflation already surged to 3.96% YoY (up from 3.75% at end-October — already +0.16 percentage points above the 3.80% full-month threshold), with the biweekly INPC rising +0.54% to 148.110. The jump was driven by a +2.72% biweekly (+4.90% YoY) spike in the non-core index as warm-season electricity subsidies ended across 11 Mexican cities (electricity +20.74% biweekly) alongside sharp produce gains (tomate verde +39.31%, jitomate +28.95%, chile poblano +26.97%), while core inflation stood at 3.68% YoY (-0.10% biweekly). Because the first half of November is already printing 3.96% YoY with structural November electricity tariff resets locked in, full-month November INPC is strongly positioned to print >= 3.80% on Dec 9.",
+    "links": [
+      "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_1q2026_11.pdf",
+      "https://www.tiempo.com.mx/economia/repunta-inflacion-primera-quincena-noviembre-muy-cerca-4-porciento-noviembre-2026/"
+    ]
+  },
+  {
+    "tag": "china-nbs-nov-ppi",
+    "marketAddress": "0x71917b135a4702a3ae7276acbb2c42509e72ea8c",
+    "question": "Will China's NBS November 2026 PPI be up 6.0%+ YoY in the Dec 9 release?",
+    "note": "Per the National Bureau of Statistics of China official October 2026 PPI release (published 2026-11-10, stats.gov.cn/english/PressRelease/202611/t20261111_1965806.html), China's headline industrial producer price index ALREADY accelerated sharply from +5.0% YoY in September to +5.7% YoY in October 2026 (+0.7% MoM), driven by a +7.4% YoY surge in means-of-production prices (while consumer goods edged down -0.1% YoY). At +5.7% YoY with +0.7% monthly momentum, headline PPI sits only 0.3 percentage points below the +6.0% YoY threshold entering November — even accounting for softer factory demand in NBS October Manufacturing PMI (49.3, down from 50.1, stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html).",
+    "links": [
+      "https://www.stats.gov.cn/english/PressRelease/202611/t20261111_1965806.html",
+      "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html"
+    ]
+  },
+  {
+    "tag": "uk-ons-oct-gdp",
+    "marketAddress": "0x10d5075e3fb5b43f3d67205cd89694b97a92d0e1",
+    "question": "Will UK ONS report monthly GDP growth ≥0.1% for Oct 2026 (first estimate, MoM) in its Dec 11 release?",
+    "note": "Per the UK Office for National Statistics official October 2026 Retail Sales bulletin (ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/october2026), Great Britain retail sales volumes jumped +0.7% MoM in October 2026 — substantially beating flat consensus and rebounding from a -0.6% fall in September — led by non-food stores (+1.1% MoM) and food stores, lifting 3M/3M sales volume growth to +0.4%. Complementing hard ONS retail output, S&P Global UK October Composite PMI printed 52.9 (Manufacturing 52.8), marking a fifth consecutive month of private-sector expansion consistent with October monthly GDP printing >= +0.1% MoM on Dec 11.",
+    "links": [
+      "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/october2026"
+    ]
+  },
+  {
+    "tag": "swiss-fso-nov-cpi",
+    "marketAddress": "0xecace7b63b2e044dd339e7512cf4360713a8e156",
+    "question": "Will Swiss FSO report Nov 2026 CPI YoY inflation ≥1.6% in its Dec 2 release?",
+    "note": "Per the Swiss Federal Statistical Office (FSO / BFS) official October 2026 CPI press release (published 2026-11-03, bfs.admin.ch/en/newnsb/UA8hylpLYO6i), Switzerland's Consumer Price Index rose +0.2% MoM in October to 101.7 points (Dec 2025 = 100), pushing annual YoY inflation up sharply by +0.5 percentage points from 1.0% (September) to 1.5% YoY (October) — only 0.1 percentage points below the 1.6% November threshold. Monthly upward drivers were heating oil, petrol, diesel, footwear, and outpatient hospital services, while core inflation held steady at +0.5% YoY.",
+    "links": [
+      "https://www.bfs.admin.ch/en/newnsb/UA8hylpLYO6i",
+      "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36894291/master"
+    ]
+  },
+  {
+    "tag": "turkey-nov-cpi-30",
+    "marketAddress": "0x48c2f4d761be00f8d9342a7de34d54673c506631",
+    "question": "Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026?",
+    "note": "In the Central Bank of the Republic of Turkey (CBRT / TCMB) November 2026 Survey of Market Participants (reported 2026-11-13 by Hurriyet Daily News, hurriyetdailynews.com/turkiyes-year-end-inflation-expectations-edge-up-to-30-percent-229353), financial and real-sector professionals revised year-end 2026 CPI inflation expectations upward from 29.63% (October) to 30.04% (strictly above 30.00%), while 12-month-ahead expectations rose to 24.04% and year-end USD/TRY climbed to 51.61. Simultaneously, CBRT's mid-November Inflation Report revised its official 2026 year-end forecast upward from 28% to 29.5%, while real-sector (31.70%) and household (43.24%) inflation expectations remain anchored well above 30%, supporting TurkStat's Nov 2026 print staying >= 30.00% YoY.",
+    "links": [
+      "https://www.hurriyetdailynews.com/turkiyes-year-end-inflation-expectations-edge-up-to-30-percent-229353"
+    ]
+  }
+]
