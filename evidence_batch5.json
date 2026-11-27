@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "spain-vox-blackout-tracking",
+    "marketAddress": "0x55b0fabfcdf6125415854cc193ecd8cdc75bc382",
+    "question": "Will Vox win ≥60 of 350 Congress seats in Spain's Nov 29, 2026 general election, per Interior Ministry provisional results?",
+    "note": "In Spain's blackout-period daily tracking poll ('sondeo australiano' / GESOP) published 2026-11-26 09:06 CET by Libertad Digital (libertaddigital.com/espana/2026-11-26/el-sondeo-australiano-mantiene-la-mayoria-clara-de-la-derecha-y-una-participacion-historica-que-sigue-subiendo-7497634/), Vox dropped -1.1 percentage points and 3-4 seats in 24 hours: falling from 18.3% (59-63 seats) on Tuesday to 17.2% and a 55-60 seat range on Thursday Nov 26 as PP arrested vote leakage and rose to 31.9% (128-135 seats). With the upper bound of Vox's final pre-election tracking range now sitting right at 60 (55-60), crossing >=60 seats faces late-campaign downward momentum (earlier GESOP baseline: electografica.com/2026/11/encuesta-gesop-261123.html).",
+    "links": [
+      "https://www.libertaddigital.com/espana/2026-11-26/el-sondeo-australiano-mantiene-la-mayoria-clara-de-la-derecha-y-una-participacion-historica-que-sigue-subiendo-7497634/",
+      "https://www.electografica.com/2026/11/encuesta-gesop-261123.html"
+    ]
+  },
+  {
+    "tag": "fide-wcc-after-game3",
+    "marketAddress": "0x42fdc3fb099766fd01289f215cd399146e1f224e",
+    "question": "After Game 8 (Dec 3, 2026), will Sindarov have strictly more points than Gukesh in the 2026 FIDE World Championship?",
+    "note": "Entering the Nov 27 rest day after 3 classical games in Geneva (en.wikipedia.org/wiki/World_Chess_Championship_2026), the 2026 FIDE World Championship match between Javokhir Sindarov (2782) and defending champion Gukesh Dommaraju (2710) is tied 1.5-1.5 following three consecutive draws (Game 1 ½-½, Game 2 ½-½ in 20 moves, Game 3 ½-½ in 60 moves on Nov 26). Crucially, only 5 games remain before the Game 8 cutoff (Nov 28-Dec 3), and Sindarov has already spent 2 of his 4 White games (Games 1 & 3) without scoring a win, leaving Gukesh with the White pieces in 3 of the remaining 5 games (Games 4, 6, and 8). Even with Sindarov's +72 Elo rating advantage, the high classical draw rate and Gukesh's 3-to-2 White color edge across the 5 remaining games make the 62.1% market price for Sindarov strictly leading after Game 8 look elevated.",
+    "links": [
+      "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+    ]
+  },
+  {
+    "tag": "us-nfp-nov2026-claims189k",
+    "marketAddress": "0x6d14f2291c886a3469e988a7f80d307802a40c0a",
+    "question": "Will the BLS Employment Situation for Nov 2026 (Dec 4) report a first-print NFP change of +90,000 or more?",
+    "note": "Per the U.S. Department of Labor weekly unemployment insurance claims report released 2026-11-25 (pymnts.com/economy/2026/us-jobless-claims-drop-by-13000-and-support-consumer-confidence-rebound/ and cbnunfiltered.com/u-s-jobless-claims-fall-to-189000-below-expectations-2/), seasonally adjusted initial jobless claims for the week ending Nov 21, 2026 dropped -13,000 to 189,000—a four-month low well below the ~200,000 economist consensus—while the 4-week moving average fell -1,500 to 196,000. Sub-200k initial claims across the mid-November BLS establishment survey reference period indicate minimal layoff pressure heading into the Dec 4 November NFP release.",
+    "links": [
+      "https://www.pymnts.com/economy/2026/us-jobless-claims-drop-by-13000-and-support-consumer-confidence-rebound/",
+      "https://cbnunfiltered.com/u-s-jobless-claims-fall-to-189000-below-expectations-2/"
+    ]
+  },
+  {
+    "tag": "germany-nov2026-cpi-ifo",
+    "marketAddress": "0x0d79f61a3cf6c6a83501fcb6abd22eddb4ab6a58",
+    "question": "Will Destatis's preliminary German CPI (VPI) annual rate for Nov 2026, published 2026-11-30, be 2.8% or higher?",
+    "note": "Per Destatis's official October 2026 press release (destatis.de/EN/Press/2026/11/PE26_392_611.html), Germany's headline CPI YoY rate already stood at exactly +2.8% in October 2026 (with energy prices surging +12.7% YoY and core inflation at +2.1%, while a temporary October fuel discount damped the headline print). Meanwhile, the November 2026 ifo Business Climate index ticked up to 90.6 from 90.1 in October (aktiencheck.de/artikel/konjunktur-deutschland-ifo-906-konsumklima-minus-302-wirtschaftsweise-heben), and with the prior rate already sitting right at the 2.8% threshold amid elevated energy prices, preliminary Nov 30 CPI faces strong upside risk to print >=2.8%.",
+    "links": [
+      "https://www.destatis.de/EN/Press/2026/11/PE26_392_611.html",
+      "https://aktiencheck.de/artikel/konjunktur-deutschland-ifo-906-konsumklima-minus-302-wirtschaftsweise-heben"
+    ]
+  },
+  {
+    "tag": "valencia-marathon-sub203",
+    "marketAddress": "0x20dee82eb91956386496658e86ce5696edd09b25",
+    "question": "Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish in under 2:03:00?",
+    "note": "Per Marathon Journal's 2026-11-23 report confirming race organizers' announcement (marathonjournal.com/john-korir-withdraws-from-valencia/), defending champion John Korir officially withdrew from the Dec 6, 2026 Maraton Valencia Trinidad Alfonso Zurich due to a buildup injury, delivering a second major blow to the men's elite field following Yomif Kejelcha's earlier withdrawal. Losing both headline sub-2:03 favorites materially lowers the probability of a sub-2:03:00 winning time compared to the current 57.8% YES market price.",
+    "links": [
+      "https://marathonjournal.com/john-korir-withdraws-from-valencia/"
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "tag": "swiss-war-materiel-kmg",
+    "marketAddress": "0x191257a08df3a827a9a02fa54926ed9507b4497a",
+    "question": "Will Swiss voters approve the 19 Dec 2025 amendment to the War Materiel Act in the federal vote of Nov 29, 2026?",
+    "note": "Per the second SRG trend poll conducted by gfs.bern and published by SRF on 2026-11-18 (srf.ch/news/zweite-srg-umfrage-kriegsmaterialgesetz-pattsituation-mit-leichtem-ja-vorteil), the Nov 29 vote on the War Materiel Act (Kriegsmaterialgesetz) amendment is a statistical dead heat ('Pattsituation'): 49% favor ('bestimmt' or 'eher' Yes) vs 46% oppose ('bestimmt' or 'eher' No), with 5% undecided. Compared to the first SRG poll (49% Yes, 41% No, 10% undecided), Yes stalled at 49% while the No camp gained +5 percentage points as undecideds broke against the amendment, leaving the outcome tightly contested ahead of Nov 29 (official federal dossier: seco.admin.ch/en/referendum-wma).",
+    "links": [
+      "https://www.srf.ch/news/zweite-srg-umfrage-kriegsmaterialgesetz-pattsituation-mit-leichtem-ja-vorteil",
+      "https://www.seco.admin.ch/en/referendum-wma"
+    ]
+  },
+  {
+    "tag": "japan-upper-house-food-tax",
+    "marketAddress": "0x169f02be2177934e0d9fbb29c52b1d6d1891026c",
+    "question": "Will Japan's House of Councillors pass the food consumption tax cut bill in a plenary vote on or before Dec 9, 2026?",
+    "note": "Breaking 2026-11-27 Jiji Press / Nippon.com report (nippon.com/ja/articles/-/58086, published 19:23 JST): On Nov 27, Japan's House of Councillors voted 124 opposed vs 120 in favor (244 votes cast) to reject the 8-party opposition censure motion against Education Minister Seki, demonstrating that the LDP-Ishin ruling coalition—backed by the Japan Conservative Party and 3 independents (Kenichiro Saito, Sachiko Hirayama, Yoshio Mochizuki)—can assemble a working Upper House majority (124/244). Crucially, ruling and opposition camps formally agreed on Nov 27 to resume the paused Upper House special committee deliberations on the food consumption tax cut bill on Dec 2, 2026, with Prime Minister Sanae Takaichi vowing full effort to enact it before the Dec 12 Diet session close (bill context: okabecpa.jp/news/food-consumption-tax-bill-upper-house-2026.html).",
+    "links": [
+      "https://www.nippon.com/ja/articles/-/58086",
+      "https://okabecpa.jp/news/food-consumption-tax-bill-upper-house-2026.html"
+    ]
+  },
+  {
+    "tag": "swiss-federal-council-aeschi",
+    "marketAddress": "0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2",
+    "question": "Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succeeding Guy Parmelin, per parlament.ch?",
+    "note": "The SVP parliamentary group officially nominated a two-man German-speaking ticket of Thomas Aeschi (Zug) and Michael Graber (Valais) to succeed outgoing Romand Federal Councillor Guy Parmelin (svp.ch press release). However, ahead of the Dec 9 United Federal Assembly vote, three public petitions branding the ticket unelectable ('Unwählbar') have surpassed 100,000 signatures (watson.ch/schweiz/bundesrat/245693099-fast-100-000-unterschriften-gegen-thomas-aeschi-und-michael-graber), and cross-party backlash from SP, Greens, Centre, and French-speaking politicians over the all-German-speaking ticket raises concrete risk of Parliament electing Graber or an off-ticket/wild-card candidate instead of Aeschi.",
+    "links": [
+      "https://www.svp.ch/aktuell/publikationen/medienmitteilungen/bundesratsersatzwahl-svp-fraktion-nominiert-zweier-ticket-mit-thomas-aeschi-und-michael-graber/",
+      "https://www.watson.ch/schweiz/bundesrat/245693099-fast-100-000-unterschriften-gegen-thomas-aeschi-und-michael-graber"
+    ]
+  },
+  {
+    "tag": "nodejs-v26-14-0-lts",
+    "marketAddress": "0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0",
+    "question": "Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?",
+    "note": "As of 2026-11-27, Node.js has an open non-draft release proposal PR #67664 ('2026-11-30, Version 26.14.0 Lithium (LTS)', github.com/nodejs/node/pull/67664, opened Nov 20, updated Nov 25) targeting 2026-11-30—11 days ahead of the Dec 11 cutoff. The Windows coverage build failure flagged Nov 22 by releaser @aduh95 already has a single-commit cherry-pick fix identified on Nov 23-24 (commit c84f6149f2ca92529a600eea39a701effb2d2237 from PR #67591). Meanwhile, nodejs.org/dist/index.json shows the last v26 release was v26.13.1 on 2026-11-10, consistent with Node.js's biweekly LTS cadence.",
+    "links": [
+      "https://github.com/nodejs/node/pull/67664",
+      "https://nodejs.org/dist/index.json"
+    ]
+  },
+  {
+    "tag": "ietf-mpls-mna-ioam-discuss",
+    "marketAddress": "0xda5d046f5bac4bbfa5abe32bc52787725548d4ee",
+    "question": "Will any IESG member record a DISCUSS on draft-ietf-mpls-mna-ioam in the IETF Datatracker by 2026-12-03 23:59 UTC?",
+    "note": "As of 2026-11-27, the live IETF Datatracker ballot for draft-ietf-mpls-mna-ioam (rev -20 uploaded 2026-11-26T15:40:49Z) records ZERO DISCUSS positions across the first 4 ballots: 1 YES (Jim Guichard) and 3 NO OBJECTION (Éric Vyncke on -18, Gunter Van de Velde on -19, Jen Linkova), with 11 ADs still 'No Record' ('Needs 6 more YES or NO OBJECTION positions to pass'). Both INT AD Éric Vyncke and RTG AD Gunter Van de Velde explicitly filed their technical questions (IOAM-DEX In-Stack vs Post-Stack, RFC 3032 transit MTU/fragmentation, NASL/NAL counting) as non-blocking COMMENTs, and the authors already published rev -20 on Nov 26.",
+    "links": [
+      "https://datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/ballot/",
+      "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-mpls-mna-ioam/?format=json"
+    ]
+  }
+]
